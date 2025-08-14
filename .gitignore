@@ -21,7 +21,7 @@ target
 #.idea/
 
 # Let's not commit binaries. If you need one, download from fonts.google.com
-font.ttf
+**/*.ttf
 
 # Omit temporary / back-up files
 **/*.bak.rs
