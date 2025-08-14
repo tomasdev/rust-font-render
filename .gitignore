@@ -26,3 +26,5 @@ font.ttf
 # Omit temporary / back-up files
 **/*.bak.rs
 **/*.tmp
+
+.DS_Store
